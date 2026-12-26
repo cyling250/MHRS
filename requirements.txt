@@ -1,0 +1,12 @@
+# Runtime dependencies of the MHRS reference implementation.
+# Versions are the ones the paper results were produced with.
+# Any CPython >= 3.10 should work.
+numpy==2.5.2
+opencv-python==5.0.0.93
+matplotlib==3.11.1
+scipy==1.18.1
+rich==15.0.0
+
+# Development / CI
+pytest==9.1.1
+ruff==0.16.4

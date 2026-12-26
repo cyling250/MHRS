@@ -1,0 +1,52 @@
+# ---------------------------------------------------------------------------
+# Local-only material, deliberately not published with the code.
+# ---------------------------------------------------------------------------
+
+# Maintainer notes and planning documents (this is a directory; the Python
+# dependency list lives in requirements.txt above)
+docs/HANDOVER.md
+docs/handover/
+requirements/
+
+# Manuscript sources and figures, kept with the paper
+md/
+
+# ---------------------------------------------------------------------------
+# Data and experiment output
+# ---------------------------------------------------------------------------
+res/
+out/
+mask/
+manual_fig/
+
+# Scratch area for throwaway session scripts
+temp_scripts/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+
+# Document build scratch
+tmp_docx_build/
+
+# ---------------------------------------------------------------------------
+# IDE and OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
